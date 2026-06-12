@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import CatalogHeader from "@/components/CatalogHeader";
 import ProductGrid from "@/components/ProductGrid";

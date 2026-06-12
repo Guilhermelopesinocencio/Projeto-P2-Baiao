@@ -1,3 +1,5 @@
+"use client";
+
 import { useMemo, useState } from "react";
 import CatalogHeader from "@/components/CatalogHeader";
 import ProductGrid from "@/components/ProductGrid";
