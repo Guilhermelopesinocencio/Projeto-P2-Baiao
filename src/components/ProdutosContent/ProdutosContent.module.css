@@ -1,0 +1,32 @@
+.section {
+  padding: 100px 0 60px;
+  min-height: 70vh;
+  background: var(--bg);
+}
+
+.maxWidth {
+  max-width: 1200px;
+  padding: 0 20px;
+  margin: auto;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.contador {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
