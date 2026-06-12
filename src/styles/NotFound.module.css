@@ -1,0 +1,17 @@
+.loading,
+.notFound {
+  padding: 120px 20px 60px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  min-height: 50vh;
+}
+
+.notFound h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.notFound a {
+  color: var(--active-color);
+  font-size: 16px;
+}

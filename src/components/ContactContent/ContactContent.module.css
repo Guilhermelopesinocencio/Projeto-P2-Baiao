@@ -1,0 +1,41 @@
+.column {
+  width: calc(50% - 20px);
+}
+
+.left p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.row i {
+  font-size: 24px;
+  color: var(--text);
+}
+
+.info {
+  margin-left: 16px;
+}
+
+.head {
+  font-weight: 600;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.subTitle {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .column {
+    width: 100%;
+  }
+}

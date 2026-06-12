@@ -1,0 +1,102 @@
+.section {
+  padding: 100px 0 60px;
+  min-height: 70vh;
+  background: var(--bg);
+}
+
+.maxWidth {
+  max-width: 1000px;
+  padding: 0 20px;
+  margin: auto;
+}
+
+.voltar {
+  display: inline-block;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.voltar:hover {
+  color: var(--text);
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.imageBox {
+  flex: 1;
+  min-width: 280px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.marca {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+.nome {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.preco {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.descricao {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.noCarrinho {
+  font-size: 14px;
+  color: #16a34a;
+  margin-bottom: 12px;
+}
+
+.verCarrinho {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--text-muted);
+  text-decoration: underline;
+}
+
+.verCarrinho:hover {
+  color: var(--text);
+}
